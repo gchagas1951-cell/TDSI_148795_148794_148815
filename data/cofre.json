@@ -1,0 +1,23 @@
+{
+    "utilizadores": {
+        "gustavo": {
+            "hash_password": "8f492ab1f5e3957d3259114a9bf00221e2e69d73f9c30c5d89aedce989c661b9",
+            "salt": "fb8aaf77f28e25b44a8840e8d870d619",
+            "notas": [
+                {
+                    "titulo_cifrado": "gAAAAABrLBFB3MvR-qrPE1FQ7HGE47Zo7oDrwBWSKB19YIJTFWVpNlh9yrLH7RKtfn-WfY-J9ZE15HvokxMjQpusjtCbmGV8YK9FTR_Sw_dGi3evpjGclwU=",
+                    "conteudo_cifrado": "gAAAAABrLBFByrRR5hCMCvvuLYmVpBV-QG9YagQMzqRrnwLedEWen2UWVRcIYXMQeF-ilG3X20VSzrKVQPM4peqrbkeHuk7ocV6hnsyDf87zXYtDBGgvK24="
+                },
+                {
+                    "titulo_cifrado": "gAAAAABrLBFxBsHUzOmo2lCLwwtyqvlOsZdaed4vEJMSQerdNYcjc0-XqgThdUcBeGpt6AuOHC4e6Ouh4q6x9xVtcc4SC_v1M3AMrcNpFGeLWZat7qlZMTM=",
+                    "conteudo_cifrado": "gAAAAABrLBFxCmYzFMg0YtZS7jJjMEvRjOxwBYI89vj2L6fPNOBkPi4BZa7gFb5CMOg84Lag8b_ckL1_2t80NHXFia8zRQhpZJHp_Ji8E3nLAmRw9FtSR6w="
+                }
+            ]
+        },
+        "yuri": {
+            "hash_password": "0034aebe512284d052ce8fb746b0512aaeceb7463c5ef71bbf277fe6b8e2ba7c",
+            "salt": "58c90d08adf78efa652b37df4638a08b",
+            "notas": []
+        }
+    }
+}
